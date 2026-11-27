@@ -1,0 +1,319 @@
+{
+  "project": "cutting_unit_001",
+  "kind": "cutting",
+  "parameters": {
+    "cut_length": 700,
+    "material_thickness": 0.4,
+    "terrace": 2
+  },
+  "specified": {
+    "cut_length": 700,
+    "material_thickness": 0.4,
+    "terrace": 2
+  },
+  "assumed": {},
+  "poses": [
+    "model"
+  ],
+  "checks": {
+    "model": [
+      {
+        "name": "solid_count",
+        "expected": 8,
+        "measured": 8,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "valid_solid",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "component_IDs",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE.volume_mm3",
+        "expected": 3817999.999999999,
+        "measured": 3817999.999999999,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z.volume_mm3",
+        "expected": 156800.0,
+        "measured": 156800.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER.volume_mm3",
+        "expected": 111999.99999999997,
+        "measured": 111999.99999999997,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "NEST.volume_mm3",
+        "expected": 341759.99999999994,
+        "measured": 341759.99999999994,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "AL_SHEET.volume_mm3",
+        "expected": 11200.00000000016,
+        "measured": 11200.00000000016,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "STRIPPER.volume_mm3",
+        "expected": 211680.0,
+        "measured": 211680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "UPPER_CUTTER.volume_mm3",
+        "expected": 223999.99999999994,
+        "measured": 223999.99999999994,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CAM.volume_mm3",
+        "expected": 28500.528553366603,
+        "measured": 28500.528553366603,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "cut_length",
+        "expected": 700,
+        "measured": 700.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "material_thickness",
+        "expected": 0.4,
+        "measured": 0.4000000000000057,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "terrace",
+        "expected": 2,
+        "measured": 2.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/SERVO_Z.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/LOWER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/NEST.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/AL_SHEET.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/STRIPPER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/LOWER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/NEST.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/AL_SHEET.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/STRIPPER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO_Z/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER/NEST.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER/AL_SHEET.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER/STRIPPER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "LOWER_CUTTER/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "NEST/AL_SHEET.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "NEST/STRIPPER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "NEST/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "NEST/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "AL_SHEET/STRIPPER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "AL_SHEET/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "AL_SHEET/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "STRIPPER/UPPER_CUTTER.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "STRIPPER/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "UPPER_CUTTER/CAM.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      }
+    ]
+  },
+  "positions_mm": {},
+  "status": "PASS",
+  "freecad": "1.0.0"
+}

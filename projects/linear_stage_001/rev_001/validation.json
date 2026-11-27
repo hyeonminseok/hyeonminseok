@@ -1,0 +1,506 @@
+{
+  "project": "linear_stage_001",
+  "kind": "stage",
+  "parameters": {
+    "length": 400,
+    "width": 300,
+    "thickness": 20,
+    "stroke": 100
+  },
+  "specified": {
+    "length": 400,
+    "width": 300,
+    "thickness": 20,
+    "stroke": 100
+  },
+  "assumed": {},
+  "poses": [
+    "home",
+    "mid",
+    "end"
+  ],
+  "checks": {
+    "home": [
+      {
+        "name": "solid_count",
+        "expected": 5,
+        "measured": 5,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "valid_solid",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "component_IDs",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE.volume_mm3",
+        "expected": 2400000.0,
+        "measured": 2400000.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE.volume_mm3",
+        "expected": 358400.0,
+        "measured": 358400.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO.volume_mm3",
+        "expected": 26460.0,
+        "measured": 26460.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "length",
+        "expected": 400,
+        "measured": 400.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "width",
+        "expected": 300,
+        "measured": 300.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "thickness",
+        "expected": 20,
+        "measured": 20.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_L.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "carriage_center_x",
+        "expected": -50.0,
+        "measured": -50.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      }
+    ],
+    "mid": [
+      {
+        "name": "solid_count",
+        "expected": 5,
+        "measured": 5,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "valid_solid",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "component_IDs",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE.volume_mm3",
+        "expected": 2400000.0,
+        "measured": 2400000.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE.volume_mm3",
+        "expected": 358400.0,
+        "measured": 358400.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO.volume_mm3",
+        "expected": 26460.0,
+        "measured": 26460.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "length",
+        "expected": 400,
+        "measured": 400.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "width",
+        "expected": 300,
+        "measured": 300.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "thickness",
+        "expected": 20,
+        "measured": 20.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_L.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "carriage_center_x",
+        "expected": 0.0,
+        "measured": 0.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      }
+    ],
+    "end": [
+      {
+        "name": "solid_count",
+        "expected": 5,
+        "measured": 5,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "valid_solid",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "component_IDs",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE.volume_mm3",
+        "expected": 2400000.0,
+        "measured": 2400000.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R.volume_mm3",
+        "expected": 119680.0,
+        "measured": 119680.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE.volume_mm3",
+        "expected": 358400.0,
+        "measured": 358400.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "SERVO.volume_mm3",
+        "expected": 26460.0,
+        "measured": 26460.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "length",
+        "expected": 400,
+        "measured": 400.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "width",
+        "expected": 300,
+        "measured": 300.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "thickness",
+        "expected": 20,
+        "measured": 20.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_L.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/GUIDE_R.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_L/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/CARRIAGE.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "GUIDE_R/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "CARRIAGE/SERVO.overlap_mm3",
+        "expected": 0,
+        "measured": 0.0,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "carriage_center_x",
+        "expected": 50.0,
+        "measured": 50.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "stroke_mm",
+        "expected": 100,
+        "measured": 100.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      }
+    ]
+  },
+  "positions_mm": {
+    "home": -50.0,
+    "mid": 0.0,
+    "end": 50.0
+  },
+  "status": "PASS",
+  "freecad": "1.0.0"
+}

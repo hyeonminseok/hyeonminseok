@@ -1,0 +1,169 @@
+{
+  "project": "base_plate_001",
+  "kind": "plate",
+  "parameters": {
+    "length": 100,
+    "width": 80,
+    "thickness": 10,
+    "diameter": 8,
+    "offset": 10
+  },
+  "specified": {
+    "length": 100,
+    "width": 80,
+    "thickness": 10,
+    "diameter": 8,
+    "offset": 10
+  },
+  "assumed": {},
+  "poses": [
+    "model"
+  ],
+  "checks": {
+    "model": [
+      {
+        "name": "solid_count",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "valid_solid",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "component_IDs",
+        "expected": 1,
+        "measured": 1,
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      {
+        "name": "BASE_PLATE.volume_mm3",
+        "expected": 77989.38070170254,
+        "measured": 77989.38070170254,
+        "tolerance": 0.001,
+        "status": "PASS"
+      },
+      {
+        "name": "length",
+        "expected": 100,
+        "measured": 100.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "width",
+        "expected": 80,
+        "measured": 80.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "thickness",
+        "expected": 10,
+        "measured": 10.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_count",
+        "expected": 4,
+        "measured": 4,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_1.x",
+        "expected": 10,
+        "measured": 10.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_1.y",
+        "expected": 10,
+        "measured": 10.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_1.diameter",
+        "expected": 8,
+        "measured": 8.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_2.x",
+        "expected": 10,
+        "measured": 10.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_2.y",
+        "expected": 70,
+        "measured": 70.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_2.diameter",
+        "expected": 8,
+        "measured": 8.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_3.x",
+        "expected": 90,
+        "measured": 90.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_3.y",
+        "expected": 10,
+        "measured": 10.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_3.diameter",
+        "expected": 8,
+        "measured": 8.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_4.x",
+        "expected": 90,
+        "measured": 90.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_4.y",
+        "expected": 70,
+        "measured": 70.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      },
+      {
+        "name": "hole_4.diameter",
+        "expected": 8,
+        "measured": 8.0,
+        "tolerance": 0.01,
+        "status": "PASS"
+      }
+    ]
+  },
+  "positions_mm": {},
+  "status": "PASS",
+  "freecad": "1.0.0"
+}

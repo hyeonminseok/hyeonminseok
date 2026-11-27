@@ -1,0 +1,5 @@
+# Preserve bytes from CAD exporters across checkouts and archives.
+*.step binary
+*.FCStd binary
+*.pdf binary
+*.dxf -text

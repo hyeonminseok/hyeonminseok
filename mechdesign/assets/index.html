@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MechDesign · FreeCAD 설계</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/mesh.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span aria-hidden="true">◇</span><h1>MechDesign</h1></div>
+  <div class="toolbar selectors"><label>프로젝트 <select id="project-picker"></select></label>
+    <label>Revision <select id="revisions"></select></label></div>
+</header>
+<main>
+<div class="workbench">
+  <aside>
+    <section class="panel tree"><h2>모델 트리</h2><ul id="parts"></ul></section>
+    <section class="panel"><h2>설계 요청</h2>
+      <label>프로젝트 ID <input id="project-id" value="base_plate_trial" maxlength="48"></label>
+      <label>모델 유형 <select id="kind"><option value="plate">베이스 플레이트</option><option value="stage">X축 이송 조립</option><option value="cutting">AL 커팅 컨셉</option></select></label>
+      <label id="request-field">자연어 요구 <textarea id="request" rows="4" maxlength="2000" placeholder="베이스 플레이트 100 × 80 × 10 mm. Ø8 관통홀 4개 각 모서리에서 10 mm."></textarea></label>
+      <p class="hint">치수 입력으로 생성하려면 자연어를 비웁니다.</p>
+      <div class="toolbar"><button id="example">예제 채우기</button><button id="generate" class="primary">형상 생성</button></div>
+    </section>
+  </aside>
+  <section class="panel viewport">
+    <div class="figure-head"><h2 id="model-title">설계 결과</h2><span id="state"></span></div>
+    <div class="toolbar modes"><button id="model-view" aria-pressed="true">3D 형상</button><button id="draw-view" aria-pressed="false">2D 도면</button>
+      <label id="pose-field">자세 <select id="pose"></select></label></div>
+    <div id="camera" class="toolbar camera">
+      <button data-view="iso">등각</button><button data-view="top">상면</button><button data-view="front">정면</button><button data-view="right">우측</button>
+      <button id="zoom-in" aria-label="확대">+</button><button id="zoom-out" aria-label="축소">−</button><button id="fit">맞춤</button>
+    </div>
+    <div class="view-stage">
+      <canvas id="canvas" tabindex="0" aria-label="CAD 모델"></canvas>
+      <img id="drawing" alt="정면·평면·우측 도면" hidden>
+      <p id="empty">저장된 설계나 예제를 선택하세요.</p>
+    </div>
+    <div class="viewport-footer"><span id="visibility"></span><nav id="downloads" aria-label="산출물"></nav></div>
+  </section>
+  <aside>
+    <section class="panel"><h2>설계 파라미터</h2><div id="parameters"></div></section>
+    <section class="panel"><h2>FreeCAD 실측</h2><div id="engine" class="hint"></div><div id="summary"></div>
+      <details><summary>검증 항목</summary><ul id="measurements"></ul></details>
+    </section>
+  </aside>
+</div>
+<p id="activity" role="status"></p><p id="error" role="alert"></p>
+</main>
+</body>
+</html>

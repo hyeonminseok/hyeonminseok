@@ -1,0 +1,11 @@
+{
+  "project": "base_plate_001",
+  "kind": "plate",
+  "parameters": {
+    "length": 100,
+    "width": 80,
+    "thickness": 10,
+    "diameter": 8,
+    "offset": 10
+  }
+}

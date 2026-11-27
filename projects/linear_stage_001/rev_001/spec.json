@@ -1,0 +1,10 @@
+{
+  "project": "linear_stage_001",
+  "kind": "stage",
+  "parameters": {
+    "length": 400,
+    "width": 300,
+    "thickness": 20,
+    "stroke": 100
+  }
+}
